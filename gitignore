@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Éditeurs et système
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Données MLSUM et fichiers qui en recopient le texte
+# (usage limité à la recherche et à l'enseignement : ne pas redistribuer)
+*.parquet
+fiches_lecture.txt
+exemples_limites_rouge.txt
+article_*.txt
+# Ajoutée par précaution (fichier intermédiaire de la partie 5)
+annotation_17_ancien.csv
+
+# Fichiers temporaires et archives
+*.tmp
+*.zip

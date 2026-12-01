@@ -1,0 +1,8 @@
+datasets
+pandas
+pyarrow
+nltk
+ollama
+tqdm
+rouge-score
+matplotlib
